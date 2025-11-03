@@ -1,0 +1,14 @@
+# Vagrant
+.vagrant/
+*.log
+
+# VirtualBox
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+
+# OS
+.DS_Store
+Thumbs.db
+
